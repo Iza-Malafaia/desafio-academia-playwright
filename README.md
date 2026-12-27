@@ -1,4 +1,4 @@
-# Desafio Técnico — Automação Banco QA (Playwright + Cucumber)
+# Desafio Técnico — Automação Banco QA (Playwright)
 
 Este projeto faz parte do Desafio Técnico da **Academia de Testes 2026 (Accenture)**.  
 Ele contém **testes automatizados** para o módulo **Banco QA** da plataforma **Testa aí QA** — ou seja, em vez de uma pessoa abrir o navegador e clicar manualmente para testar se o depósito funciona, o próprio código faz isso de forma rápida e automática.
